@@ -43,7 +43,7 @@
                                     <rect class="day" x="150" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
                                     <rect class="day" x="165" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="180" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
                                 </g>
                             </svg>
                         </div>
@@ -1107,14 +1107,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="178.3926025813909" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="178.3926025813909" y="0" width="119.84742824118666" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="298.2400308225776" y="0" width="60.974764014640726" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="359.2147948372183" y="0" width="43.104604122519746" height="8" fill="#dea584"/>
-                    <rect mask="url(#languages-bar)" x="402.31939895973807" y="0" width="16.117896359083026" height="8" fill="#00B4AB"/>
-                    <rect mask="url(#languages-bar)" x="418.43729531882104" y="0" width="15.48372182623772" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="433.9210171450588" y="0" width="13.114236178000386" height="8" fill="#000080"/>
-                    <rect mask="url(#languages-bar)" x="447.0352533230592" y="0" width="12.964746676940859" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="183.20422431243378" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="183.20422431243378" y="0" width="117.36069053532235" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="300.5649148477561" y="0" width="59.70958672208971" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="360.2745015698458" y="0" width="42.21021826926547" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="402.4847198391113" y="0" width="16.19395223862969" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="418.67867207774094" y="0" width="15.783462978212443" height="8" fill="#00B4AB"/>
+                    <rect mask="url(#languages-bar)" x="434.4621350559534" y="0" width="12.842126329119738" height="8" fill="#000080"/>
+                    <rect mask="url(#languages-bar)" x="447.3042613850732" y="0" width="12.695738614926823" height="8" fill="#f34b7d"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -1143,15 +1143,15 @@
                     </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                            <path fill="#00B4AB" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
-                        </svg>
-                        Dart
-                    </div>
-                    <div class="field center no-wrap language">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                             <path fill="#f1e05a" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                         </svg>
                         JavaScript
+                    </div>
+                    <div class="field center no-wrap language">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                            <path fill="#00B4AB" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                        </svg>
+                        Dart
                     </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
